@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JOAT Analytics Demo</title>
+
+  <script src="https://cdn.amplitude.com/libs/analytics-browser-2.11.10-min.js.gz"></script>
+
+</head>
+
+<body style="font-family: Arial; padding: 40px;">
+
+  <h1>Grow Your Business With Better Analytics</h1>
+
+  <p>
+    This is a demo landing page for Amplitude event tracking assessment.
+  </p>
+
+  <button id="signupBtn" style="padding:10px; margin-right:10px;">
+    Sign Up
+  </button>
+
+  <button id="demoBtn" style="padding:10px;">
+    Request Demo
+  </button>
+
+  <script>
+
+    amplitude.init("608edaa6ac3635dcf6a81654528db207");
+
+    amplitude.track("Page Viewed");
+
+    document.getElementById("signupBtn")
+      .addEventListener("click", function () {
+
+      amplitude.track("Sign Up Clicked");
+
+      alert("Sign Up clicked");
+
+    });
+
+    document.getElementById("demoBtn")
+      .addEventListener("click", function () {
+
+      amplitude.track("Request Demo Clicked");
+
+      alert("Request Demo clicked");
+
+    });
+
+  </script>
+
+</body>
+</html>
